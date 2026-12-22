@@ -2,7 +2,7 @@
 
 《星布谷地》的 Windows 小助手。选好今天想做的事，点一次「执行计划」，就可以在游戏顶部查看进度，随时接手。
 
-**[下载 Windows 64 位安装包](https://github.com/githudaaa/BuguBird/releases/latest)**　·　当前版本 v0.2.1
+**[下载 Windows 64 位安装包](https://github.com/githudaaa/BuguBird/releases/latest)**　·　当前版本 v0.3.0
 
 > 不咕鸟是非官方工具，会识别游戏画面并模拟键鼠操作。使用脚本有账号被封禁的风险，请在使用前了解游戏规则，谨慎决定是否使用。
 
@@ -20,7 +20,7 @@
 
 ## 第一次使用
 
-1. 在 **Releases** 下载 `BuguBird-0.2.1-Setup-x64.exe`，安装后打开「不咕鸟」。推荐使用 Windows 11 64 位，并安装简体中文 OCR。
+1. 在 **Releases** 下载 `BuguBird-0.3.0-Setup-x64.exe`，安装后打开「不咕鸟」。推荐使用 Windows 11 64 位，并安装简体中文 OCR。
 2. 按 Windows 提示授权，阅读首次使用须知。打开助手不会自动接管游戏。
 3. 在「今日计划」勾选任务，点击「执行计划」。首次建议先选一项，留意顶部的进度提示。
 
