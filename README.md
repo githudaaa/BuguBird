@@ -2,7 +2,7 @@
 
 《星布谷地》的 Windows 小助手。导入图纸，在沙盘里看一眼，再决定要不要动工。
 
-**[下载 Windows 64 位安装包](https://github.com/githudaaa/BuguBird/releases/latest)**　·　当前版本 v0.7.0　·　[问题反馈](https://github.com/githudaaa/BuguBird/issues/new)
+**[下载 Windows 64 位安装包](https://github.com/githudaaa/BuguBird/releases/latest)**　·　当前版本 v0.7.1　·　[问题反馈](https://github.com/githudaaa/BuguBird/issues/new)
 
 > 不咕鸟是非官方工具，会识别游戏画面并模拟键鼠操作。使用脚本有账号被封禁的风险，请在使用前了解游戏规则，谨慎决定是否使用。
 
@@ -26,7 +26,7 @@
 
 ## 安装与快捷键
 
-在 Releases 下载 `BuguBird-0.7.0-Setup-x64.exe`。已安装的用户可在「设置」检查更新。推荐使用 Windows 11 64 位，并安装简体中文 OCR。
+在 Releases 下载 `BuguBird-0.7.1-Setup-x64.exe`。已安装的用户可在「设置」检查更新。推荐使用 Windows 11 64 位，并安装简体中文 OCR。
 
 首次启动按 Windows 提示授权，阅读使用须知。打开助手不会自动接管游戏。
 
